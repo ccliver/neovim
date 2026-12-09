@@ -28,6 +28,8 @@ require("lazy").setup({
     priority = 1000,
     config = function()
       vim.cmd.colorscheme("monokai-pro-classic")
+      vim.api.nvim_set_hl(0, "LineNr", { fg = "#a8a8a8" })
+      vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "#d0d0d0" })
     end,
   },
   { "hashivim/vim-terraform" },
